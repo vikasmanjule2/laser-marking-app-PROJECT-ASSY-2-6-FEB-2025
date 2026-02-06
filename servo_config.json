@@ -1,0 +1,30 @@
+{
+    "servo_control_mode": "modbus",
+    "comment": "Set to 'direct' for Advantech direct control or 'modbus' for PLC ladder logic control",
+    "modbus_servo_registers": {
+        "target_position": 1,
+        "current_position": 2,
+        "command": 3,
+        "status": 4,
+        "velocity": 5,
+        "error_code": 6
+    },
+    "servo_commands": {
+        "idle": 0,
+        "home": 1,
+        "move_absolute": 2,
+        "move_relative": 3,
+        "stop": 4,
+        "servo_on": 5,
+        "servo_off": 6,
+        "reset_error": 7
+    },
+    "servo_status": {
+        "idle": 0,
+        "ready": 1,
+        "moving": 2,
+        "homing": 3,
+        "error": 4,
+        "disabled": 5
+    }
+}

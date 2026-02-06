@@ -1,0 +1,12 @@
+--- CRASH REPORT ---
+Timestamp: 2025-07-10 22:37:12
+
+Exception Type: TypeError
+Exception Value: 'bool' object is not callable
+
+--- TRACEBACK ---
+Traceback (most recent call last):
+  File "D:\Hyundai\Application\Laser_marking - v0024 07 julay - Copy\plant_layout_ui_qt.py", line 227, in _update_status
+    if self.auto_mode and self.auto_mode.is_running():
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+TypeError: 'bool' object is not callable

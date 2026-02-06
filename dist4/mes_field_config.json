@@ -1,0 +1,12 @@
+{
+  "fields_to_keep": [
+    "field1",
+    "field2",
+    "field3"
+  ],
+  "trimming_rules": {
+    "field1": {"strip": true, "substr": [0, 10]},
+    "field2": {"strip": true},
+    "field3": {}
+  }
+} 

@@ -1,0 +1,20 @@
+{
+  "retentive_checkbox": true,
+  "latch_on_fault_checkbox": true,
+  "servo_bypass_check": false,
+  "Camera_bypass_check": true,
+  "label_present_bypass_check": false,
+  "color_sensor_bypass_check": false,
+  "job_bypass_check": false,
+  "interlocks_bypass_check": true,
+  "tesa_tape_bypass_check": false,
+  "laser_ready_bypass_check": false,
+  "laser_error_bypass_check": false,
+  "servo_ready_bypass_check": false,
+  "laser_marking_bypass_check": false,
+  "door1_bypass_check": true,
+  "door2_bypass_check": true,
+  "door3_bypass_check": true,
+  "lvdt_bypass_check": true,
+  "fault_reset_auth_check": false
+}

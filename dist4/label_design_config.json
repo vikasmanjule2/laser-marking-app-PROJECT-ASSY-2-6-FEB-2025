@@ -1,0 +1,3068 @@
+[
+  {
+    "job_number": "0001",
+    "cross_job_number": "0000",
+    "label_name": "CRETA",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "550",
+    "home_pos_white": "0",
+    "cut_pos_white": "550",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "region_code": "161",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 2
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "36",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0001",
+    "cross_job_number": "0000",
+    "label_name": "EXTER",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "550",
+    "home_pos_white": "0",
+    "cut_pos_white": "550",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "region_code": "161",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 2
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "36",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0001",
+    "cross_job_number": "0000",
+    "label_name": "VENUE",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "550",
+    "home_pos_white": "0",
+    "cut_pos_white": "550",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "region_code": "161",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 2
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "36",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0012",
+    "cross_job_number": "0000",
+    "label_name": "VENUE N Line",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "550",
+    "home_pos_white": "0",
+    "cut_pos_white": "550",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "region_code": "161",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "001",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "002",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 2
+      },
+      {
+        "id": "003",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "004",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "006",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "007",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "27",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0001",
+    "cross_job_number": "0000",
+    "label_name": "ALCAZAR",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "550",
+    "home_pos_white": "0",
+    "cut_pos_white": "550",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "region_code": "161",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 2
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "2",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0001",
+    "cross_job_number": "0000",
+    "label_name": "TUCSON",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "550",
+    "home_pos_white": "0",
+    "cut_pos_white": "550",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "region_code": "161",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 2
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "3",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0001",
+    "cross_job_number": "0000",
+    "label_name": "IONIQ",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "550",
+    "home_pos_white": "0",
+    "cut_pos_white": "550",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "region_code": "161",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 2
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "1",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0002",
+    "cross_job_number": "0000",
+    "label_name": "CRETA",
+    "region_code": "163",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      },
+      {
+        "id": "009",
+        "col_name": "total_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "010",
+        "col_name": "max_traction_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "011",
+        "col_name": "frt_axle_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "012",
+        "col_name": "rr_axle_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "5",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0002",
+    "cross_job_number": "0000",
+    "label_name": "ALCAZAR",
+    "region_code": "163",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 2
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      },
+      {
+        "id": "009",
+        "col_name": "total_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "010",
+        "col_name": "max_traction_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "011",
+        "col_name": "frt_axle_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "012",
+        "col_name": "rr_axle_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "4",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0003",
+    "cross_job_number": "0000",
+    "label_name": "VENUE",
+    "region_code": "163",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 2
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      },
+      {
+        "id": "009",
+        "col_name": "total_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "010",
+        "col_name": "max_traction_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "011",
+        "col_name": "frt_axle_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "012",
+        "col_name": "rr_axle_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "6",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0022",
+    "cross_job_number": "0000",
+    "label_name": "VENUE N Line",
+    "region_code": "163",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "001",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "002",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "003",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "004",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "006",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "007",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      },
+      {
+        "id": "008",
+        "col_name": "total_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "009",
+        "col_name": "max_traction_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "010",
+        "col_name": "frt_axle_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "011",
+        "col_name": "rr_axle_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "38",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0004",
+    "cross_job_number": "0000",
+    "label_name": "CRETA",
+    "region_code": "167",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "7",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0004",
+    "cross_job_number": "0000",
+    "label_name": "ALCAZAR",
+    "region_code": "167",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "8",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0005",
+    "cross_job_number": "0000",
+    "label_name": "VENUE",
+    "region_code": "167",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      },
+      {
+        "id": "009",
+        "col_name": "total_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "9",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0023",
+    "cross_job_number": "0000",
+    "label_name": "VENUE N Line",
+    "region_code": "167",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "001",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "002",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "003",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "004",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "006",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "007",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "29",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0006",
+    "cross_job_number": "0000",
+    "label_name": "CRETA",
+    "region_code": "168",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      },
+      {
+        "id": "009",
+        "col_name": "total_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "010",
+        "col_name": "frt_axle_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "011",
+        "col_name": "rr_axle_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "37",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0006",
+    "cross_job_number": "0000",
+    "label_name": "ALCAZAR",
+    "region_code": "168",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      },
+      {
+        "id": "009",
+        "col_name": "total_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "010",
+        "col_name": "frt_axle_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "011",
+        "col_name": "rr_axle_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "11",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0007",
+    "cross_job_number": "0000",
+    "label_name": "VENUE",
+    "region_code": "168",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      },
+      {
+        "id": "009",
+        "col_name": "total_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "010",
+        "col_name": "frt_axle_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "011",
+        "col_name": "rr_axle_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "37",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0024",
+    "cross_job_number": "0000",
+    "label_name": "VENUE N Line",
+    "region_code": "168",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "001",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "002",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "003",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "004",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "006",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "007",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      },
+      {
+        "id": "008",
+        "col_name": "total_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "009",
+        "col_name": "frt_axle_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "010",
+        "col_name": "rr_axle_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "39",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0008",
+    "cross_job_number": "0000",
+    "label_name": "CRETA",
+    "region_code": "169",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      },
+      {
+        "id": "009",
+        "col_name": "total_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "13",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0008",
+    "cross_job_number": "0000",
+    "label_name": "ALCAZAR",
+    "region_code": "169",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      },
+      {
+        "id": "009",
+        "col_name": "total_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "14",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0009",
+    "cross_job_number": "0000",
+    "label_name": "VENUE",
+    "region_code": "169",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      },
+      {
+        "id": "009",
+        "col_name": "total_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "15",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0032",
+    "cross_job_number": "0000",
+    "label_name": "VENUE N Line",
+    "region_code": "169",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "001",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "002",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "003",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "004",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "006",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "007",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      },
+      {
+        "id": "008",
+        "col_name": "total_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "31",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0010",
+    "cross_job_number": "0000",
+    "label_name": "CRETA",
+    "region_code": "170",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "16",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0010",
+    "cross_job_number": "0000",
+    "label_name": "ALCAZAR",
+    "region_code": "170",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "17",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0011",
+    "cross_job_number": "0000",
+    "label_name": "VENUE",
+    "region_code": "170",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "18",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0033",
+    "cross_job_number": "0000",
+    "label_name": "VENUE N Line",
+    "region_code": "170",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "001",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "002",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "003",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "004",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "006",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "007",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "32",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0013",
+    "label_name": "CRETA",
+    "region_code": "171",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "001",
+        "col_name": "prod_mm_yy2",
+        "trim_start": 0,
+        "trim_end": 20
+      },
+      {
+        "id": "002",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "003",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "25",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "cross_command": "",
+    "cross_job_number": "0000",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0013",
+    "label_name": "ALCAZAR",
+    "region_code": "171",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "001",
+        "col_name": "prod_mm_yy2",
+        "trim_start": 0,
+        "trim_end": 20
+      },
+      {
+        "id": "002",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "003",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "25",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "cross_command": "",
+    "cross_job_number": "0000",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0014",
+    "label_name": "VENUE",
+    "region_code": "171",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "001",
+        "col_name": "prod_mm_yy2",
+        "trim_start": 0,
+        "trim_end": 20
+      },
+      {
+        "id": "002",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "003",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "25",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "cross_command": "",
+    "cross_job_number": "0000",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0014",
+    "label_name": "VENUE N Line",
+    "region_code": "171",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "001",
+        "col_name": "prod_mm_yy2",
+        "trim_start": 0,
+        "trim_end": 20
+      },
+      {
+        "id": "002",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "003",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "25",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "cross_command": "",
+    "cross_job_number": "0000",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0015",
+    "cross_job_number": "0000",
+    "label_name": "CRETA",
+    "region_code": "172",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "880",
+    "home_pos_white": "0",
+    "cut_pos_white": "880",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "19",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0015",
+    "cross_job_number": "0000",
+    "label_name": "ALCAZAR",
+    "region_code": "172",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "880",
+    "home_pos_white": "0",
+    "cut_pos_white": "880",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "20",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0016",
+    "cross_job_number": "0000",
+    "label_name": "IONIQ",
+    "region_code": "174",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "550",
+    "home_pos_white": "0",
+    "cut_pos_white": "550",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "21",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0017",
+    "cross_job_number": "0000",
+    "label_name": "CRETA Electr",
+    "region_code": "175",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "001",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "002",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "003",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "004",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "005",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "006",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      },
+      {
+        "id": "007",
+        "col_name": "total_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "max_traction_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "009",
+        "col_name": "frt_axle_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "010",
+        "col_name": "rr_axle_weight",
+        "trim_start": 0,
+        "trim_end": 4
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "22",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0018",
+    "cross_job_number": "0000",
+    "label_name": "CRETA Electr",
+    "region_code": "176",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "710",
+    "home_pos_white": "0",
+    "cut_pos_white": "710",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "001",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "002",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "003",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "004",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "005",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "006",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "23",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0019",
+    "cross_job_number": "0000",
+    "label_name": "CRETA Electr",
+    "region_code": "177",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "550",
+    "home_pos_white": "0",
+    "cut_pos_white": "550",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "001",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "002",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "003",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "004",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "005",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "006",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "24",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0037",
+    "label_name": "CRETA",
+    "region_code": "756",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "880",
+    "home_pos_white": "0",
+    "cut_pos_white": "880",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "model_name",
+        "trim_start": 0,
+        "trim_end": 10
+      },
+      {
+        "id": "001",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "002",
+        "col_name": "engine_no",
+        "trim_start": 0,
+        "trim_end": 12
+      },
+      {
+        "id": "003",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "004",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "005",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "006",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "007",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "008",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "cross_command": "",
+    "cross_job_number": "0000",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  },
+  {
+    "job_number": "0038",
+    "label_name": "IONIQ 5",
+    "region_code": "174",
+    "label_width": "",
+    "label_height": "",
+    "home_pos_black": "0",
+    "cut_pos_black": "550",
+    "home_pos_white": "0",
+    "cut_pos_white": "550",
+    "bin_output_addr": "",
+    "cutter_output_addr": "",
+    "placeholders": [
+      {
+        "id": "000",
+        "col_name": "p_c",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "001",
+        "col_name": "space2",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "002",
+        "col_name": "ext_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "003",
+        "col_name": "int_color",
+        "trim_start": 0,
+        "trim_end": 3
+      },
+      {
+        "id": "004",
+        "col_name": "vin",
+        "trim_start": 0,
+        "trim_end": 17
+      },
+      {
+        "id": "005",
+        "col_name": "trim_seq",
+        "trim_start": 0,
+        "trim_end": 4
+      },
+      {
+        "id": "006",
+        "col_name": "trim_line",
+        "trim_start": 0,
+        "trim_end": 1
+      }
+    ],
+    "camera": {
+      "trigger_cmd": "",
+      "cam_prog_cmd_for_data": "40",
+      "cam_prog_cmd_for_present": "999",
+      "cross_cmd": "0000"
+    },
+    "label_present_check_cmd": "",
+    "cross_command": "",
+    "cross_job_number": "0000",
+    "laser_mark_trigger": "WX,StartMarking=1\\r"
+  }
+]

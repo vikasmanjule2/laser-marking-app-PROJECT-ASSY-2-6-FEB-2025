@@ -1,0 +1,842 @@
+[
+  {
+    "name": "SURGE ARRESTER FEEDBACK",
+    "description": "SURGE ARRESTER FEEDBACK is active",
+    "conditions": [
+      {
+        "tag": 1,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "SURGE ARRESTER"
+  },
+  {
+    "name": "CONTROLLER AC FEEDBACK",
+    "description": "CONTROLLER AC FEEDBACK is active",
+    "conditions": [
+      {
+        "tag": 2,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "MCB 7"
+  },
+  {
+    "name": "LASER HEAD AC FEEDBACK",
+    "description": "LASER HEAD AC FEEDBACK is active",
+    "conditions": [
+      {
+        "tag": 3,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "MCB 8"
+  },
+  {
+    "name": "UPS POWER FEEDBACK",
+    "description": "UPS POWER FEEDBACK is active",
+    "conditions": [
+      {
+        "tag": 4,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "MCB 11"
+  },
+  {
+    "name": "LASER HEAD POWER FEEDBACK",
+    "description": "LASER HEAD POWER FEEDBACK is active",
+    "conditions": [
+      {
+        "tag": 5,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "MCB 12"
+  },
+  {
+    "name": "IPC 1 POWER",
+    "description": "IPC 1 POWER is active",
+    "conditions": [
+      {
+        "tag": 6,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "MCB 13"
+  },
+  {
+    "name": "IPC 2 POWER",
+    "description": "IPC 2 POWER is active",
+    "conditions": [
+      {
+        "tag": 7,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "MCB 14"
+  },
+  {
+    "name": "FUME EXTRACTOR POWER",
+    "description": "FUME EXTRACTOR POWER is active",
+    "conditions": [
+      {
+        "tag": 8,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "MCB 15"
+  },
+  {
+    "name": "TO BIOLINK /SCANNER POWER",
+    "description": "TO BIOLINK /SCANNER POWER is active",
+    "conditions": [
+      {
+        "tag": 9,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "MCB 16"
+  },
+  {
+    "name": "TO SERVO AMPLIFIER POWER",
+    "description": "TO SERVO AMPLIFIER POWER is active",
+    "conditions": [
+      {
+        "tag": 10,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "MCB 18"
+  },
+  {
+    "name": "TO MODULAR IO POWER 24VDC",
+    "description": "TO MODULAR IO POWER 24VDC is active",
+    "conditions": [
+      {
+        "tag": 11,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "MCB 20"
+  },
+  {
+    "name": "TO ETHERNET HUB 1 & 2 POWER 24VDC",
+    "description": "TO ETHERNET HUB 1 & 2 POWER 24VDC is active",
+    "conditions": [
+      {
+        "tag": 12,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "MCB 21"
+  },
+  {
+    "name": "TO SMOKE DETECTOR POWER 24VDC",
+    "description": "TO SMOKE DETECTOR POWER 24VDC is active",
+    "conditions": [
+      {
+        "tag": 13,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "MCB 23"
+  },
+  {
+    "name": "TO SAFETY OUTPUT POWER 24VDC",
+    "description": "TO SAFETY OUTPUT POWER 24VDC is active",
+    "conditions": [
+      {
+        "tag": 14,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "MCB 23"
+  },
+  {
+    "name": "TO KEYENCE CAMERA POWER",
+    "description": "TO KEYENCE CAMERA POWER is active",
+    "conditions": [
+      {
+        "tag": 15,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "MCB 24"
+  },
+  {
+    "name": "PANEL E SHOP",
+    "description": "PANEL E SHOP is active",
+    "conditions": [
+      {
+        "tag": 16,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "PANEL E SHOP"
+  },
+  {
+    "name": "MANUAL",
+    "description": "MANUAL is active",
+    "conditions": [
+      {
+        "tag": 17,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "SSW"
+  },
+  {
+    "name": "AUTO",
+    "description": "AUTO is active",
+    "conditions": [
+      {
+        "tag": 18,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "SSW"
+  },
+  {
+    "name": "HOME POSITION",
+    "description": "HOME POSITION is active",
+    "conditions": [
+      {
+        "tag": 19,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "GREEN ILPB"
+  },
+  {
+    "name": "AUTO START",
+    "description": "AUTO START is active",
+    "conditions": [
+      {
+        "tag": 20,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "YELLOW ILPB"
+  },
+  {
+    "name": "SERVO FWD",
+    "description": "SERVO FWD is active",
+    "conditions": [
+      {
+        "tag": 21,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "SSPB"
+  },
+  {
+    "name": "SERVO REV",
+    "description": "SERVO REV is active",
+    "conditions": [
+      {
+        "tag": 22,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "SSPB"
+  },
+  {
+    "name": "FAULT RESET",
+    "description": "FAULT RESET is active",
+    "conditions": [
+      {
+        "tag": 23,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Warning",
+    "critical": false,
+    "equipment": "YELLOW PB"
+  },
+  {
+    "name": "LAMP TEST",
+    "description": "LAMP TEST is active",
+    "conditions": [
+      {
+        "tag": 24,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "YELLOW ILPB"
+  },
+  {
+    "name": "BUZZER RESET",
+    "description": "BUZZER RESET is active",
+    "conditions": [
+      {
+        "tag": 25,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "YELLOW PB"
+  },
+  {
+    "name": "CUTTER CYL DN",
+    "description": "CUTTER CYL DN is active",
+    "conditions": [
+      {
+        "tag": 26,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "SSPB"
+  },
+  {
+    "name": "CUTTER CYL UP",
+    "description": "CUTTER CYL UP is active",
+    "conditions": [
+      {
+        "tag": 27,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "SSPB"
+  },
+  {
+    "name": "MES HIGH",
+    "description": "MES HIGH is active",
+    "conditions": [
+      {
+        "tag": 29,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "SPARE"
+  },
+  {
+    "name": "SCANNER MODE",
+    "description": "SCANNER MODE is active",
+    "conditions": [
+      {
+        "tag": 30,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "SCANNER MODE"
+  },
+  {
+    "name": "CONTROL ON F/B",
+    "description": "CONTROL ON F/B is active",
+    "conditions": [
+      {
+        "tag": 32,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "CONTROL ON F/B"
+  },
+  {
+    "name": "OPERATOR PANEL EMG STOP FEEDBACK",
+    "description": "OPERATOR PANEL EMG STOP FEEDBACK is active",
+    "conditions": [
+      {
+        "tag": 33,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Critical",
+    "critical": true,
+    "equipment": "CR203"
+  },
+  {
+    "name": "SMOKE DETECTOR ALARM",
+    "description": "SMOKE DETECTOR ALARM is active",
+    "conditions": [
+      {
+        "tag": 35,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Critical",
+    "critical": true,
+    "equipment": "CR106"
+  },
+  {
+    "name": "CAMERA ERROR",
+    "description": "CAMERA ERROR is active",
+    "conditions": [
+      {
+        "tag": 36,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Critical",
+    "critical": true,
+    "equipment": ""
+  },
+  {
+    "name": "CAMERA RUN",
+    "description": "CAMERA RUN is active",
+    "conditions": [
+      {
+        "tag": 37,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": ""
+  },
+  {
+    "name": "TESA TAPE DETECTION SENSOR(LR-TB200C)",
+    "description": "TESA TAPE DETECTION SENSOR(LR-TB200C) is active",
+    "conditions": [
+      {
+        "tag": 38,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": ""
+  },
+  {
+    "name": "LABEL DETECTION COLLECTION TRAY SENSOR (E3FA-DP22)",
+    "description": "LABEL DETECTION COLLECTION TRAY SENSOR (E3FA-DP22) is active",
+    "conditions": [
+      {
+        "tag": 39,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": ""
+  },
+  {
+    "name": "CUTTER COVER SENSOR (E3Z-D87)",
+    "description": "CUTTER COVER SENSOR (E3Z-D87) is active",
+    "conditions": [
+      {
+        "tag": 40,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": ""
+  },
+  {
+    "name": "COLOR SENSOR (LR-W500C)",
+    "description": "COLOR SENSOR (LR-W500C) is active",
+    "conditions": [
+      {
+        "tag": 41,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": ""
+  },
+  {
+    "name": "LASER CONTROLLER ERROR",
+    "description": "LASER CONTROLLER ERROR is active",
+    "conditions": [
+      {
+        "tag": 42,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Critical",
+    "critical": true,
+    "equipment": ""
+  },
+  {
+    "name": "LASER CONTROLLER WARNING",
+    "description": "LASER CONTROLLER WARNING is active",
+    "conditions": [
+      {
+        "tag": 43,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Warning",
+    "critical": false,
+    "equipment": ""
+  },
+  {
+    "name": "LASER TRIGGER READY",
+    "description": "LASER TRIGGER READY is active",
+    "conditions": [
+      {
+        "tag": 44,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": ""
+  },
+  {
+    "name": "LASER MARKING",
+    "description": "LASER MARKING is active",
+    "conditions": [
+      {
+        "tag": 45,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": ""
+  },
+  {
+    "name": "LASER MARKING COMPLETE",
+    "description": "LASER MARKING COMPLETE is active",
+    "conditions": [
+      {
+        "tag": 46,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": ""
+  },
+  {
+    "name": "FUME EXTRACTOR READY System OK output N/O",
+    "description": "FUME EXTRACTOR READY System OK output N/O is active",
+    "conditions": [
+      {
+        "tag": 47,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "D4NS-1AF"
+  },
+  {
+    "name": "FUME EXTRACTOR ERROR",
+    "description": "FUME EXTRACTOR ERROR is active",
+    "conditions": [
+      {
+        "tag": 48,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Critical",
+    "critical": true,
+    "equipment": ""
+  },
+  {
+    "name": "DOOR LOCK 1",
+    "description": "DOOR LOCK 1 not engaged",
+    "conditions": [
+      {
+        "tag": 49,
+        "operator": "<=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Critical",
+    "critical": true,
+    "equipment": "D4NS-1AF"
+  },
+  {
+    "name": "DOOR LOCK 2",
+    "description": "DOOR LOCK 2 not engaged",
+    "conditions": [
+      {
+        "tag": 50,
+        "operator": "<=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Critical",
+    "critical": true,
+    "equipment": "D4NS-1AF"
+  },
+  {
+    "name": "DOOR LOCK 3",
+    "description": "DOOR LOCK 3 not engaged",
+    "conditions": [
+      {
+        "tag": 51,
+        "operator": "<=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Critical",
+    "critical": true,
+    "equipment": "D4NS-1AF"
+  },
+  {
+    "name": "REED RIGHT FB",
+    "description": "REED RIGHT FB is active",
+    "conditions": [
+      {
+        "tag": 52,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "REED RIGHT FB"
+  },
+  {
+    "name": "REED LEFT FB",
+    "description": "REED LEFT FB is active",
+    "conditions": [
+      {
+        "tag": 53,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "REED LEFT FB"
+  },
+  {
+    "name": "REED CENTER FB",
+    "description": "REED CENTER FB is active",
+    "conditions": [
+      {
+        "tag": 54,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "REED CENTER FB"
+  },
+  {
+    "name": "CUTTER UP REED SW",
+    "description": "CUTTER UP REED SW is active",
+    "conditions": [
+      {
+        "tag": 55,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "REED SW"
+  },
+  {
+    "name": "CUTTER DN REED SW",
+    "description": "CUTTER DN REED SW is active",
+    "conditions": [
+      {
+        "tag": 56,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "REED SW"
+  },
+  {
+    "name": "Roll Change active",
+    "description": "Roll Change active is active",
+    "conditions": [
+      {
+        "tag": 58,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "Roll Change SSW"
+  },
+  {
+    "name": "LEFT POSITION NEED",
+    "description": "LEFT POSITION NEED is active",
+    "conditions": [
+      {
+        "tag": 59,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "LEFT POSITION NEED"
+  },
+  {
+    "name": "RIGHT POSITION NEED",
+    "description": "RIGHT POSITION NEED is active",
+    "conditions": [
+      {
+        "tag": 60,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "RIGHT POSITION NEED"
+  },
+  {
+    "name": "ADVANCE PULSE",
+    "description": "ADVANCE PULSE is active",
+    "conditions": [
+      {
+        "tag": 61,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "ADVANCE PULSE"
+  },
+  {
+    "name": "Roll Change FWD",
+    "description": "Roll Change FWD is active",
+    "conditions": [
+      {
+        "tag": 62,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "Roll Change FWD PB"
+  },
+  {
+    "name": "Roll Change REV",
+    "description": "Roll Change REV is active",
+    "conditions": [
+      {
+        "tag": 63,
+        "operator": ">=",
+        "value": 0.0
+      }
+    ],
+    "severity": "Info",
+    "critical": false,
+    "equipment": "Roll Change REV PB"
+  },
+  {
+    "name": "aeeeeeeeeeeeeeeeee",
+    "description": "dddddddddddddddd",
+    "severity": "Info",
+    "equipment": "dddddd",
+    "critical": false,
+    "conditions": [
+      {
+        "tag": "47",
+        "operator": "==",
+        "value": "1"
+      }
+    ]
+  }
+]

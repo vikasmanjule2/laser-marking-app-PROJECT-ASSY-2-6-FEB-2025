@@ -1,0 +1,2015 @@
+[
+    {
+        "name": "Roll Change REV",
+        "time": "2025-11-06 19:22:39",
+        "message": "Roll Change REV is active (Tag 63 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "Roll Change FWD",
+        "time": "2025-11-06 19:22:39",
+        "message": "Roll Change FWD is active (Tag 62 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "ADVANCE PULSE",
+        "time": "2025-11-06 19:22:39",
+        "message": "ADVANCE PULSE is active (Tag 61 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "RIGHT POSITION NEED",
+        "time": "2025-11-06 19:22:39",
+        "message": "RIGHT POSITION NEED is active (Tag 60 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "LEFT POSITION NEED",
+        "time": "2025-11-06 19:22:39",
+        "message": "LEFT POSITION NEED is active (Tag 59 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "Roll Change active",
+        "time": "2025-11-06 19:22:39",
+        "message": "Roll Change active is active (Tag 58 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "CUTTER DN REED SW",
+        "time": "2025-11-06 19:22:39",
+        "message": "CUTTER DN REED SW is active (Tag 56 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "CUTTER UP REED SW",
+        "time": "2025-11-06 19:22:39",
+        "message": "CUTTER UP REED SW is active (Tag 55 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "REED CENTER FB",
+        "time": "2025-11-06 19:22:39",
+        "message": "REED CENTER FB is active (Tag 54 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "REED LEFT FB",
+        "time": "2025-11-06 19:22:39",
+        "message": "REED LEFT FB is active (Tag 53 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "REED RIGHT FB",
+        "time": "2025-11-06 19:22:39",
+        "message": "REED RIGHT FB is active (Tag 52 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "DOOR LOCK 3",
+        "time": "2025-11-06 19:22:39",
+        "message": "DOOR LOCK 3 not engaged (Tag 51 <= 0.0)",
+        "status": "Active",
+        "severity": "Critical"
+    },
+    {
+        "name": "DOOR LOCK 2",
+        "time": "2025-11-06 19:22:39",
+        "message": "DOOR LOCK 2 not engaged (Tag 50 <= 0.0)",
+        "status": "Active",
+        "severity": "Critical"
+    },
+    {
+        "name": "DOOR LOCK 1",
+        "time": "2025-11-06 19:22:39",
+        "message": "DOOR LOCK 1 not engaged (Tag 49 <= 0.0)",
+        "status": "Active",
+        "severity": "Critical"
+    },
+    {
+        "name": "FUME EXTRACTOR ERROR",
+        "time": "2025-11-06 19:22:39",
+        "message": "FUME EXTRACTOR ERROR is active (Tag 48 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical"
+    },
+    {
+        "name": "FUME EXTRACTOR READY System OK output N/O",
+        "time": "2025-11-06 19:22:39",
+        "message": "FUME EXTRACTOR READY System OK output N/O is active (Tag 47 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "LASER MARKING COMPLETE",
+        "time": "2025-11-06 19:22:39",
+        "message": "LASER MARKING COMPLETE is active (Tag 46 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "LASER MARKING",
+        "time": "2025-11-06 19:22:39",
+        "message": "LASER MARKING is active (Tag 45 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "LASER TRIGGER READY",
+        "time": "2025-11-06 19:22:39",
+        "message": "LASER TRIGGER READY is active (Tag 44 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "LASER CONTROLLER WARNING",
+        "time": "2025-11-06 19:22:39",
+        "message": "LASER CONTROLLER WARNING is active (Tag 43 >= 0.0)",
+        "status": "Active",
+        "severity": "Warning"
+    },
+    {
+        "name": "LASER CONTROLLER ERROR",
+        "time": "2025-11-06 19:22:39",
+        "message": "LASER CONTROLLER ERROR is active (Tag 42 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical"
+    },
+    {
+        "name": "COLOR SENSOR (LR-W500C)",
+        "time": "2025-11-06 19:22:39",
+        "message": "COLOR SENSOR (LR-W500C) is active (Tag 41 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "CUTTER COVER SENSOR (E3Z-D87)",
+        "time": "2025-11-06 19:22:39",
+        "message": "CUTTER COVER SENSOR (E3Z-D87) is active (Tag 40 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "LABEL DETECTION COLLECTION TRAY SENSOR (E3FA-DP22)",
+        "time": "2025-11-06 19:22:39",
+        "message": "LABEL DETECTION COLLECTION TRAY SENSOR (E3FA-DP22) is active (Tag 39 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "TESA TAPE DETECTION SENSOR(LR-TB200C)",
+        "time": "2025-11-06 19:22:39",
+        "message": "TESA TAPE DETECTION SENSOR(LR-TB200C) is active (Tag 38 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "CAMERA RUN",
+        "time": "2025-11-06 19:22:39",
+        "message": "CAMERA RUN is active (Tag 37 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "CAMERA ERROR",
+        "time": "2025-11-06 19:22:39",
+        "message": "CAMERA ERROR is active (Tag 36 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical"
+    },
+    {
+        "name": "SMOKE DETECTOR ALARM",
+        "time": "2025-11-06 19:22:39",
+        "message": "SMOKE DETECTOR ALARM is active (Tag 35 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical"
+    },
+    {
+        "name": "OPERATOR PANEL EMG STOP FEEDBACK",
+        "time": "2025-11-06 19:22:39",
+        "message": "OPERATOR PANEL EMG STOP FEEDBACK is active (Tag 33 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical"
+    },
+    {
+        "name": "CONTROL ON F/B",
+        "time": "2025-11-06 19:22:39",
+        "message": "CONTROL ON F/B is active (Tag 32 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "SCANNER MODE",
+        "time": "2025-11-06 19:22:39",
+        "message": "SCANNER MODE is active (Tag 30 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "MES HIGH",
+        "time": "2025-11-06 19:22:39",
+        "message": "MES HIGH is active (Tag 29 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "CUTTER CYL UP",
+        "time": "2025-11-06 19:22:39",
+        "message": "CUTTER CYL UP is active (Tag 27 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "CUTTER CYL DN",
+        "time": "2025-11-06 19:22:39",
+        "message": "CUTTER CYL DN is active (Tag 26 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "BUZZER RESET",
+        "time": "2025-11-06 19:22:39",
+        "message": "BUZZER RESET is active (Tag 25 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "LAMP TEST",
+        "time": "2025-11-06 19:22:39",
+        "message": "LAMP TEST is active (Tag 24 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "FAULT RESET",
+        "time": "2025-11-06 19:22:39",
+        "message": "FAULT RESET is active (Tag 23 >= 0.0)",
+        "status": "Active",
+        "severity": "Warning"
+    },
+    {
+        "name": "SERVO REV",
+        "time": "2025-11-06 19:22:39",
+        "message": "SERVO REV is active (Tag 22 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "SERVO FWD",
+        "time": "2025-11-06 19:22:39",
+        "message": "SERVO FWD is active (Tag 21 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "AUTO START",
+        "time": "2025-11-06 19:22:39",
+        "message": "AUTO START is active (Tag 20 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "HOME POSITION",
+        "time": "2025-11-06 19:22:39",
+        "message": "HOME POSITION is active (Tag 19 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "AUTO",
+        "time": "2025-11-06 19:22:39",
+        "message": "AUTO is active (Tag 18 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "MANUAL",
+        "time": "2025-11-06 19:22:39",
+        "message": "MANUAL is active (Tag 17 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "PANEL E SHOP",
+        "time": "2025-11-06 19:22:39",
+        "message": "PANEL E SHOP is active (Tag 16 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "TO KEYENCE CAMERA POWER",
+        "time": "2025-11-06 19:22:39",
+        "message": "TO KEYENCE CAMERA POWER is active (Tag 15 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "TO SAFETY OUTPUT POWER 24VDC",
+        "time": "2025-11-06 19:22:39",
+        "message": "TO SAFETY OUTPUT POWER 24VDC is active (Tag 14 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "TO SMOKE DETECTOR POWER 24VDC",
+        "time": "2025-11-06 19:22:39",
+        "message": "TO SMOKE DETECTOR POWER 24VDC is active (Tag 13 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "TO ETHERNET HUB 1 & 2 POWER 24VDC",
+        "time": "2025-11-06 19:22:39",
+        "message": "TO ETHERNET HUB 1 & 2 POWER 24VDC is active (Tag 12 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "TO MODULAR IO POWER 24VDC",
+        "time": "2025-11-06 19:22:39",
+        "message": "TO MODULAR IO POWER 24VDC is active (Tag 11 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "TO SERVO AMPLIFIER POWER",
+        "time": "2025-11-06 19:22:39",
+        "message": "TO SERVO AMPLIFIER POWER is active (Tag 10 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "TO BIOLINK /SCANNER POWER",
+        "time": "2025-11-06 19:22:39",
+        "message": "TO BIOLINK /SCANNER POWER is active (Tag 9 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "FUME EXTRACTOR POWER",
+        "time": "2025-11-06 19:22:39",
+        "message": "FUME EXTRACTOR POWER is active (Tag 8 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "IPC 2 POWER",
+        "time": "2025-11-06 19:22:39",
+        "message": "IPC 2 POWER is active (Tag 7 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "IPC 1 POWER",
+        "time": "2025-11-06 19:22:39",
+        "message": "IPC 1 POWER is active (Tag 6 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "LASER HEAD POWER FEEDBACK",
+        "time": "2025-11-06 19:22:39",
+        "message": "LASER HEAD POWER FEEDBACK is active (Tag 5 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "UPS POWER FEEDBACK",
+        "time": "2025-11-06 19:22:39",
+        "message": "UPS POWER FEEDBACK is active (Tag 4 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "LASER HEAD AC FEEDBACK",
+        "time": "2025-11-06 19:22:39",
+        "message": "LASER HEAD AC FEEDBACK is active (Tag 3 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "CONTROLLER AC FEEDBACK",
+        "time": "2025-11-06 19:22:39",
+        "message": "CONTROLLER AC FEEDBACK is active (Tag 2 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "SURGE ARRESTER FEEDBACK",
+        "time": "2025-11-06 19:22:39",
+        "message": "SURGE ARRESTER FEEDBACK is active (Tag 1 >= 0.0)",
+        "status": "Active",
+        "severity": "Info"
+    },
+    {
+        "name": "Roll Change REV",
+        "time": "2025-11-06 19:14:02",
+        "message": "Roll Change REV is active (Tag 63 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "Roll Change FWD",
+        "time": "2025-11-06 19:14:02",
+        "message": "Roll Change FWD is active (Tag 62 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "ADVANCE PULSE",
+        "time": "2025-11-06 19:14:02",
+        "message": "ADVANCE PULSE is active (Tag 61 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "RIGHT POSITION NEED",
+        "time": "2025-11-06 19:14:02",
+        "message": "RIGHT POSITION NEED is active (Tag 60 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LEFT POSITION NEED",
+        "time": "2025-11-06 19:14:02",
+        "message": "LEFT POSITION NEED is active (Tag 59 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "Roll Change active",
+        "time": "2025-11-06 19:14:02",
+        "message": "Roll Change active is active (Tag 58 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CUTTER DN REED SW",
+        "time": "2025-11-06 19:14:02",
+        "message": "CUTTER DN REED SW is active (Tag 56 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CUTTER UP REED SW",
+        "time": "2025-11-06 19:14:02",
+        "message": "CUTTER UP REED SW is active (Tag 55 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "REED CENTER FB",
+        "time": "2025-11-06 19:14:02",
+        "message": "REED CENTER FB is active (Tag 54 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "REED LEFT FB",
+        "time": "2025-11-06 19:14:02",
+        "message": "REED LEFT FB is active (Tag 53 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "REED RIGHT FB",
+        "time": "2025-11-06 19:14:02",
+        "message": "REED RIGHT FB is active (Tag 52 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "DOOR LOCK 3",
+        "time": "2025-11-06 19:14:02",
+        "message": "DOOR LOCK 3 not engaged (Tag 51 <= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "DOOR LOCK 2",
+        "time": "2025-11-06 19:14:02",
+        "message": "DOOR LOCK 2 not engaged (Tag 50 <= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "DOOR LOCK 1",
+        "time": "2025-11-06 19:14:02",
+        "message": "DOOR LOCK 1 not engaged (Tag 49 <= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "FUME EXTRACTOR ERROR",
+        "time": "2025-11-06 19:14:02",
+        "message": "FUME EXTRACTOR ERROR is active (Tag 48 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "FUME EXTRACTOR READY System OK output N/O",
+        "time": "2025-11-06 19:14:02",
+        "message": "FUME EXTRACTOR READY System OK output N/O is active (Tag 47 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER MARKING COMPLETE",
+        "time": "2025-11-06 19:14:02",
+        "message": "LASER MARKING COMPLETE is active (Tag 46 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER MARKING",
+        "time": "2025-11-06 19:14:02",
+        "message": "LASER MARKING is active (Tag 45 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER TRIGGER READY",
+        "time": "2025-11-06 19:14:02",
+        "message": "LASER TRIGGER READY is active (Tag 44 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER CONTROLLER WARNING",
+        "time": "2025-11-06 19:14:02",
+        "message": "LASER CONTROLLER WARNING is active (Tag 43 >= 0.0)",
+        "status": "Active",
+        "severity": "Warning",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER CONTROLLER ERROR",
+        "time": "2025-11-06 19:14:02",
+        "message": "LASER CONTROLLER ERROR is active (Tag 42 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "COLOR SENSOR (LR-W500C)",
+        "time": "2025-11-06 19:14:02",
+        "message": "COLOR SENSOR (LR-W500C) is active (Tag 41 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CUTTER COVER SENSOR (E3Z-D87)",
+        "time": "2025-11-06 19:14:02",
+        "message": "CUTTER COVER SENSOR (E3Z-D87) is active (Tag 40 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LABEL DETECTION COLLECTION TRAY SENSOR (E3FA-DP22)",
+        "time": "2025-11-06 19:14:02",
+        "message": "LABEL DETECTION COLLECTION TRAY SENSOR (E3FA-DP22) is active (Tag 39 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TESA TAPE DETECTION SENSOR(LR-TB200C)",
+        "time": "2025-11-06 19:14:02",
+        "message": "TESA TAPE DETECTION SENSOR(LR-TB200C) is active (Tag 38 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CAMERA RUN",
+        "time": "2025-11-06 19:14:02",
+        "message": "CAMERA RUN is active (Tag 37 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CAMERA ERROR",
+        "time": "2025-11-06 19:14:02",
+        "message": "CAMERA ERROR is active (Tag 36 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "SMOKE DETECTOR ALARM",
+        "time": "2025-11-06 19:14:02",
+        "message": "SMOKE DETECTOR ALARM is active (Tag 35 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "OPERATOR PANEL EMG STOP FEEDBACK",
+        "time": "2025-11-06 19:14:02",
+        "message": "OPERATOR PANEL EMG STOP FEEDBACK is active (Tag 33 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "CONTROL ON F/B",
+        "time": "2025-11-06 19:14:02",
+        "message": "CONTROL ON F/B is active (Tag 32 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "SCANNER MODE",
+        "time": "2025-11-06 19:14:02",
+        "message": "SCANNER MODE is active (Tag 30 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "MES HIGH",
+        "time": "2025-11-06 19:14:02",
+        "message": "MES HIGH is active (Tag 29 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CUTTER CYL UP",
+        "time": "2025-11-06 19:14:02",
+        "message": "CUTTER CYL UP is active (Tag 27 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CUTTER CYL DN",
+        "time": "2025-11-06 19:14:02",
+        "message": "CUTTER CYL DN is active (Tag 26 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "BUZZER RESET",
+        "time": "2025-11-06 19:14:02",
+        "message": "BUZZER RESET is active (Tag 25 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LAMP TEST",
+        "time": "2025-11-06 19:14:02",
+        "message": "LAMP TEST is active (Tag 24 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "FAULT RESET",
+        "time": "2025-11-06 19:14:02",
+        "message": "FAULT RESET is active (Tag 23 >= 0.0)",
+        "status": "Active",
+        "severity": "Warning",
+        "cleared_time": ""
+    },
+    {
+        "name": "SERVO REV",
+        "time": "2025-11-06 19:14:02",
+        "message": "SERVO REV is active (Tag 22 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "SERVO FWD",
+        "time": "2025-11-06 19:14:02",
+        "message": "SERVO FWD is active (Tag 21 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "AUTO START",
+        "time": "2025-11-06 19:14:02",
+        "message": "AUTO START is active (Tag 20 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "HOME POSITION",
+        "time": "2025-11-06 19:14:02",
+        "message": "HOME POSITION is active (Tag 19 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "AUTO",
+        "time": "2025-11-06 19:14:02",
+        "message": "AUTO is active (Tag 18 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "MANUAL",
+        "time": "2025-11-06 19:14:02",
+        "message": "MANUAL is active (Tag 17 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "PANEL E SHOP",
+        "time": "2025-11-06 19:14:02",
+        "message": "PANEL E SHOP is active (Tag 16 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO KEYENCE CAMERA POWER",
+        "time": "2025-11-06 19:14:02",
+        "message": "TO KEYENCE CAMERA POWER is active (Tag 15 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO SAFETY OUTPUT POWER 24VDC",
+        "time": "2025-11-06 19:14:02",
+        "message": "TO SAFETY OUTPUT POWER 24VDC is active (Tag 14 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO SMOKE DETECTOR POWER 24VDC",
+        "time": "2025-11-06 19:14:02",
+        "message": "TO SMOKE DETECTOR POWER 24VDC is active (Tag 13 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO ETHERNET HUB 1 & 2 POWER 24VDC",
+        "time": "2025-11-06 19:14:02",
+        "message": "TO ETHERNET HUB 1 & 2 POWER 24VDC is active (Tag 12 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO MODULAR IO POWER 24VDC",
+        "time": "2025-11-06 19:14:02",
+        "message": "TO MODULAR IO POWER 24VDC is active (Tag 11 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO SERVO AMPLIFIER POWER",
+        "time": "2025-11-06 19:14:02",
+        "message": "TO SERVO AMPLIFIER POWER is active (Tag 10 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO BIOLINK /SCANNER POWER",
+        "time": "2025-11-06 19:14:02",
+        "message": "TO BIOLINK /SCANNER POWER is active (Tag 9 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "FUME EXTRACTOR POWER",
+        "time": "2025-11-06 19:14:02",
+        "message": "FUME EXTRACTOR POWER is active (Tag 8 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "IPC 2 POWER",
+        "time": "2025-11-06 19:14:02",
+        "message": "IPC 2 POWER is active (Tag 7 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "IPC 1 POWER",
+        "time": "2025-11-06 19:14:02",
+        "message": "IPC 1 POWER is active (Tag 6 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER HEAD POWER FEEDBACK",
+        "time": "2025-11-06 19:14:02",
+        "message": "LASER HEAD POWER FEEDBACK is active (Tag 5 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "UPS POWER FEEDBACK",
+        "time": "2025-11-06 19:14:02",
+        "message": "UPS POWER FEEDBACK is active (Tag 4 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER HEAD AC FEEDBACK",
+        "time": "2025-11-06 19:14:02",
+        "message": "LASER HEAD AC FEEDBACK is active (Tag 3 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CONTROLLER AC FEEDBACK",
+        "time": "2025-11-06 19:14:02",
+        "message": "CONTROLLER AC FEEDBACK is active (Tag 2 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "SURGE ARRESTER FEEDBACK",
+        "time": "2025-11-06 19:14:01",
+        "message": "SURGE ARRESTER FEEDBACK is active (Tag 1 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "Roll Change REV",
+        "time": "2025-11-06 19:09:30",
+        "message": "Roll Change REV is active (Tag 63 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "Roll Change FWD",
+        "time": "2025-11-06 19:09:30",
+        "message": "Roll Change FWD is active (Tag 62 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "ADVANCE PULSE",
+        "time": "2025-11-06 19:09:30",
+        "message": "ADVANCE PULSE is active (Tag 61 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "RIGHT POSITION NEED",
+        "time": "2025-11-06 19:09:30",
+        "message": "RIGHT POSITION NEED is active (Tag 60 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LEFT POSITION NEED",
+        "time": "2025-11-06 19:09:30",
+        "message": "LEFT POSITION NEED is active (Tag 59 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "Roll Change active",
+        "time": "2025-11-06 19:09:30",
+        "message": "Roll Change active is active (Tag 58 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CUTTER DN REED SW",
+        "time": "2025-11-06 19:09:30",
+        "message": "CUTTER DN REED SW is active (Tag 56 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CUTTER UP REED SW",
+        "time": "2025-11-06 19:09:30",
+        "message": "CUTTER UP REED SW is active (Tag 55 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "REED CENTER FB",
+        "time": "2025-11-06 19:09:30",
+        "message": "REED CENTER FB is active (Tag 54 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "REED LEFT FB",
+        "time": "2025-11-06 19:09:30",
+        "message": "REED LEFT FB is active (Tag 53 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "REED RIGHT FB",
+        "time": "2025-11-06 19:09:30",
+        "message": "REED RIGHT FB is active (Tag 52 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "DOOR LOCK 3",
+        "time": "2025-11-06 19:09:30",
+        "message": "DOOR LOCK 3 not engaged (Tag 51 <= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "DOOR LOCK 2",
+        "time": "2025-11-06 19:09:30",
+        "message": "DOOR LOCK 2 not engaged (Tag 50 <= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "DOOR LOCK 1",
+        "time": "2025-11-06 19:09:30",
+        "message": "DOOR LOCK 1 not engaged (Tag 49 <= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "FUME EXTRACTOR ERROR",
+        "time": "2025-11-06 19:09:30",
+        "message": "FUME EXTRACTOR ERROR is active (Tag 48 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "FUME EXTRACTOR READY System OK output N/O",
+        "time": "2025-11-06 19:09:30",
+        "message": "FUME EXTRACTOR READY System OK output N/O is active (Tag 47 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER MARKING COMPLETE",
+        "time": "2025-11-06 19:09:30",
+        "message": "LASER MARKING COMPLETE is active (Tag 46 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER MARKING",
+        "time": "2025-11-06 19:09:30",
+        "message": "LASER MARKING is active (Tag 45 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER TRIGGER READY",
+        "time": "2025-11-06 19:09:30",
+        "message": "LASER TRIGGER READY is active (Tag 44 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER CONTROLLER WARNING",
+        "time": "2025-11-06 19:09:30",
+        "message": "LASER CONTROLLER WARNING is active (Tag 43 >= 0.0)",
+        "status": "Active",
+        "severity": "Warning",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER CONTROLLER ERROR",
+        "time": "2025-11-06 19:09:30",
+        "message": "LASER CONTROLLER ERROR is active (Tag 42 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "COLOR SENSOR (LR-W500C)",
+        "time": "2025-11-06 19:09:30",
+        "message": "COLOR SENSOR (LR-W500C) is active (Tag 41 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CUTTER COVER SENSOR (E3Z-D87)",
+        "time": "2025-11-06 19:09:30",
+        "message": "CUTTER COVER SENSOR (E3Z-D87) is active (Tag 40 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LABEL DETECTION COLLECTION TRAY SENSOR (E3FA-DP22)",
+        "time": "2025-11-06 19:09:30",
+        "message": "LABEL DETECTION COLLECTION TRAY SENSOR (E3FA-DP22) is active (Tag 39 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TESA TAPE DETECTION SENSOR(LR-TB200C)",
+        "time": "2025-11-06 19:09:30",
+        "message": "TESA TAPE DETECTION SENSOR(LR-TB200C) is active (Tag 38 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CAMERA RUN",
+        "time": "2025-11-06 19:09:30",
+        "message": "CAMERA RUN is active (Tag 37 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CAMERA ERROR",
+        "time": "2025-11-06 19:09:30",
+        "message": "CAMERA ERROR is active (Tag 36 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "SMOKE DETECTOR ALARM",
+        "time": "2025-11-06 19:09:30",
+        "message": "SMOKE DETECTOR ALARM is active (Tag 35 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "OPERATOR PANEL EMG STOP FEEDBACK",
+        "time": "2025-11-06 19:09:30",
+        "message": "OPERATOR PANEL EMG STOP FEEDBACK is active (Tag 33 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "CONTROL ON F/B",
+        "time": "2025-11-06 19:09:30",
+        "message": "CONTROL ON F/B is active (Tag 32 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "SCANNER MODE",
+        "time": "2025-11-06 19:09:30",
+        "message": "SCANNER MODE is active (Tag 30 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "MES HIGH",
+        "time": "2025-11-06 19:09:30",
+        "message": "MES HIGH is active (Tag 29 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CUTTER CYL UP",
+        "time": "2025-11-06 19:09:30",
+        "message": "CUTTER CYL UP is active (Tag 27 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CUTTER CYL DN",
+        "time": "2025-11-06 19:09:30",
+        "message": "CUTTER CYL DN is active (Tag 26 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "BUZZER RESET",
+        "time": "2025-11-06 19:09:30",
+        "message": "BUZZER RESET is active (Tag 25 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LAMP TEST",
+        "time": "2025-11-06 19:09:30",
+        "message": "LAMP TEST is active (Tag 24 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "FAULT RESET",
+        "time": "2025-11-06 19:09:30",
+        "message": "FAULT RESET is active (Tag 23 >= 0.0)",
+        "status": "Active",
+        "severity": "Warning",
+        "cleared_time": ""
+    },
+    {
+        "name": "SERVO REV",
+        "time": "2025-11-06 19:09:30",
+        "message": "SERVO REV is active (Tag 22 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "SERVO FWD",
+        "time": "2025-11-06 19:09:30",
+        "message": "SERVO FWD is active (Tag 21 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "AUTO START",
+        "time": "2025-11-06 19:09:30",
+        "message": "AUTO START is active (Tag 20 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "HOME POSITION",
+        "time": "2025-11-06 19:09:30",
+        "message": "HOME POSITION is active (Tag 19 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "AUTO",
+        "time": "2025-11-06 19:09:30",
+        "message": "AUTO is active (Tag 18 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "MANUAL",
+        "time": "2025-11-06 19:09:30",
+        "message": "MANUAL is active (Tag 17 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "PANEL E SHOP",
+        "time": "2025-11-06 19:09:30",
+        "message": "PANEL E SHOP is active (Tag 16 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO KEYENCE CAMERA POWER",
+        "time": "2025-11-06 19:09:30",
+        "message": "TO KEYENCE CAMERA POWER is active (Tag 15 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO SAFETY OUTPUT POWER 24VDC",
+        "time": "2025-11-06 19:09:30",
+        "message": "TO SAFETY OUTPUT POWER 24VDC is active (Tag 14 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO SMOKE DETECTOR POWER 24VDC",
+        "time": "2025-11-06 19:09:30",
+        "message": "TO SMOKE DETECTOR POWER 24VDC is active (Tag 13 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO ETHERNET HUB 1 & 2 POWER 24VDC",
+        "time": "2025-11-06 19:09:30",
+        "message": "TO ETHERNET HUB 1 & 2 POWER 24VDC is active (Tag 12 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO MODULAR IO POWER 24VDC",
+        "time": "2025-11-06 19:09:30",
+        "message": "TO MODULAR IO POWER 24VDC is active (Tag 11 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO SERVO AMPLIFIER POWER",
+        "time": "2025-11-06 19:09:30",
+        "message": "TO SERVO AMPLIFIER POWER is active (Tag 10 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO BIOLINK /SCANNER POWER",
+        "time": "2025-11-06 19:09:30",
+        "message": "TO BIOLINK /SCANNER POWER is active (Tag 9 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "FUME EXTRACTOR POWER",
+        "time": "2025-11-06 19:09:30",
+        "message": "FUME EXTRACTOR POWER is active (Tag 8 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "IPC 2 POWER",
+        "time": "2025-11-06 19:09:30",
+        "message": "IPC 2 POWER is active (Tag 7 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "IPC 1 POWER",
+        "time": "2025-11-06 19:09:30",
+        "message": "IPC 1 POWER is active (Tag 6 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER HEAD POWER FEEDBACK",
+        "time": "2025-11-06 19:09:30",
+        "message": "LASER HEAD POWER FEEDBACK is active (Tag 5 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "UPS POWER FEEDBACK",
+        "time": "2025-11-06 19:09:30",
+        "message": "UPS POWER FEEDBACK is active (Tag 4 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER HEAD AC FEEDBACK",
+        "time": "2025-11-06 19:09:30",
+        "message": "LASER HEAD AC FEEDBACK is active (Tag 3 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CONTROLLER AC FEEDBACK",
+        "time": "2025-11-06 19:09:30",
+        "message": "CONTROLLER AC FEEDBACK is active (Tag 2 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "SURGE ARRESTER FEEDBACK",
+        "time": "2025-11-06 19:09:30",
+        "message": "SURGE ARRESTER FEEDBACK is active (Tag 1 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "Roll Change REV",
+        "time": "2025-11-06 19:01:38",
+        "message": "Roll Change REV is active (Tag 63 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "Roll Change FWD",
+        "time": "2025-11-06 19:01:38",
+        "message": "Roll Change FWD is active (Tag 62 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "ADVANCE PULSE",
+        "time": "2025-11-06 19:01:38",
+        "message": "ADVANCE PULSE is active (Tag 61 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "RIGHT POSITION NEED",
+        "time": "2025-11-06 19:01:38",
+        "message": "RIGHT POSITION NEED is active (Tag 60 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LEFT POSITION NEED",
+        "time": "2025-11-06 19:01:38",
+        "message": "LEFT POSITION NEED is active (Tag 59 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "Roll Change active",
+        "time": "2025-11-06 19:01:38",
+        "message": "Roll Change active is active (Tag 58 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CUTTER DN REED SW",
+        "time": "2025-11-06 19:01:38",
+        "message": "CUTTER DN REED SW is active (Tag 56 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CUTTER UP REED SW",
+        "time": "2025-11-06 19:01:38",
+        "message": "CUTTER UP REED SW is active (Tag 55 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "REED CENTER FB",
+        "time": "2025-11-06 19:01:38",
+        "message": "REED CENTER FB is active (Tag 54 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "REED LEFT FB",
+        "time": "2025-11-06 19:01:38",
+        "message": "REED LEFT FB is active (Tag 53 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "REED RIGHT FB",
+        "time": "2025-11-06 19:01:38",
+        "message": "REED RIGHT FB is active (Tag 52 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "DOOR LOCK 3",
+        "time": "2025-11-06 19:01:38",
+        "message": "DOOR LOCK 3 not engaged (Tag 51 <= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "DOOR LOCK 2",
+        "time": "2025-11-06 19:01:38",
+        "message": "DOOR LOCK 2 not engaged (Tag 50 <= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "DOOR LOCK 1",
+        "time": "2025-11-06 19:01:38",
+        "message": "DOOR LOCK 1 not engaged (Tag 49 <= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "FUME EXTRACTOR ERROR",
+        "time": "2025-11-06 19:01:38",
+        "message": "FUME EXTRACTOR ERROR is active (Tag 48 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "FUME EXTRACTOR READY System OK output N/O",
+        "time": "2025-11-06 19:01:38",
+        "message": "FUME EXTRACTOR READY System OK output N/O is active (Tag 47 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER MARKING COMPLETE",
+        "time": "2025-11-06 19:01:38",
+        "message": "LASER MARKING COMPLETE is active (Tag 46 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER MARKING",
+        "time": "2025-11-06 19:01:38",
+        "message": "LASER MARKING is active (Tag 45 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER TRIGGER READY",
+        "time": "2025-11-06 19:01:38",
+        "message": "LASER TRIGGER READY is active (Tag 44 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER CONTROLLER WARNING",
+        "time": "2025-11-06 19:01:38",
+        "message": "LASER CONTROLLER WARNING is active (Tag 43 >= 0.0)",
+        "status": "Active",
+        "severity": "Warning",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER CONTROLLER ERROR",
+        "time": "2025-11-06 19:01:38",
+        "message": "LASER CONTROLLER ERROR is active (Tag 42 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "COLOR SENSOR (LR-W500C)",
+        "time": "2025-11-06 19:01:38",
+        "message": "COLOR SENSOR (LR-W500C) is active (Tag 41 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CUTTER COVER SENSOR (E3Z-D87)",
+        "time": "2025-11-06 19:01:38",
+        "message": "CUTTER COVER SENSOR (E3Z-D87) is active (Tag 40 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LABEL DETECTION COLLECTION TRAY SENSOR (E3FA-DP22)",
+        "time": "2025-11-06 19:01:38",
+        "message": "LABEL DETECTION COLLECTION TRAY SENSOR (E3FA-DP22) is active (Tag 39 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TESA TAPE DETECTION SENSOR(LR-TB200C)",
+        "time": "2025-11-06 19:01:38",
+        "message": "TESA TAPE DETECTION SENSOR(LR-TB200C) is active (Tag 38 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CAMERA RUN",
+        "time": "2025-11-06 19:01:38",
+        "message": "CAMERA RUN is active (Tag 37 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CAMERA ERROR",
+        "time": "2025-11-06 19:01:38",
+        "message": "CAMERA ERROR is active (Tag 36 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "SMOKE DETECTOR ALARM",
+        "time": "2025-11-06 19:01:38",
+        "message": "SMOKE DETECTOR ALARM is active (Tag 35 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "OPERATOR PANEL EMG STOP FEEDBACK",
+        "time": "2025-11-06 19:01:38",
+        "message": "OPERATOR PANEL EMG STOP FEEDBACK is active (Tag 33 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "CONTROL ON F/B",
+        "time": "2025-11-06 19:01:38",
+        "message": "CONTROL ON F/B is active (Tag 32 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "SCANNER MODE",
+        "time": "2025-11-06 19:01:38",
+        "message": "SCANNER MODE is active (Tag 30 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "MES HIGH",
+        "time": "2025-11-06 19:01:38",
+        "message": "MES HIGH is active (Tag 29 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CUTTER CYL UP",
+        "time": "2025-11-06 19:01:38",
+        "message": "CUTTER CYL UP is active (Tag 27 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CUTTER CYL DN",
+        "time": "2025-11-06 19:01:38",
+        "message": "CUTTER CYL DN is active (Tag 26 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "BUZZER RESET",
+        "time": "2025-11-06 19:01:38",
+        "message": "BUZZER RESET is active (Tag 25 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LAMP TEST",
+        "time": "2025-11-06 19:01:38",
+        "message": "LAMP TEST is active (Tag 24 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "FAULT RESET",
+        "time": "2025-11-06 19:01:38",
+        "message": "FAULT RESET is active (Tag 23 >= 0.0)",
+        "status": "Active",
+        "severity": "Warning",
+        "cleared_time": ""
+    },
+    {
+        "name": "SERVO REV",
+        "time": "2025-11-06 19:01:38",
+        "message": "SERVO REV is active (Tag 22 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "SERVO FWD",
+        "time": "2025-11-06 19:01:38",
+        "message": "SERVO FWD is active (Tag 21 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "AUTO START",
+        "time": "2025-11-06 19:01:38",
+        "message": "AUTO START is active (Tag 20 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "HOME POSITION",
+        "time": "2025-11-06 19:01:38",
+        "message": "HOME POSITION is active (Tag 19 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "AUTO",
+        "time": "2025-11-06 19:01:38",
+        "message": "AUTO is active (Tag 18 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "MANUAL",
+        "time": "2025-11-06 19:01:38",
+        "message": "MANUAL is active (Tag 17 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "PANEL E SHOP",
+        "time": "2025-11-06 19:01:38",
+        "message": "PANEL E SHOP is active (Tag 16 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO KEYENCE CAMERA POWER",
+        "time": "2025-11-06 19:01:38",
+        "message": "TO KEYENCE CAMERA POWER is active (Tag 15 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO SAFETY OUTPUT POWER 24VDC",
+        "time": "2025-11-06 19:01:38",
+        "message": "TO SAFETY OUTPUT POWER 24VDC is active (Tag 14 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO SMOKE DETECTOR POWER 24VDC",
+        "time": "2025-11-06 19:01:38",
+        "message": "TO SMOKE DETECTOR POWER 24VDC is active (Tag 13 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO ETHERNET HUB 1 & 2 POWER 24VDC",
+        "time": "2025-11-06 19:01:38",
+        "message": "TO ETHERNET HUB 1 & 2 POWER 24VDC is active (Tag 12 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO MODULAR IO POWER 24VDC",
+        "time": "2025-11-06 19:01:38",
+        "message": "TO MODULAR IO POWER 24VDC is active (Tag 11 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO SERVO AMPLIFIER POWER",
+        "time": "2025-11-06 19:01:38",
+        "message": "TO SERVO AMPLIFIER POWER is active (Tag 10 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "TO BIOLINK /SCANNER POWER",
+        "time": "2025-11-06 19:01:38",
+        "message": "TO BIOLINK /SCANNER POWER is active (Tag 9 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "FUME EXTRACTOR POWER",
+        "time": "2025-11-06 19:01:38",
+        "message": "FUME EXTRACTOR POWER is active (Tag 8 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "IPC 2 POWER",
+        "time": "2025-11-06 19:01:38",
+        "message": "IPC 2 POWER is active (Tag 7 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "IPC 1 POWER",
+        "time": "2025-11-06 19:01:38",
+        "message": "IPC 1 POWER is active (Tag 6 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER HEAD POWER FEEDBACK",
+        "time": "2025-11-06 19:01:38",
+        "message": "LASER HEAD POWER FEEDBACK is active (Tag 5 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "UPS POWER FEEDBACK",
+        "time": "2025-11-06 19:01:37",
+        "message": "UPS POWER FEEDBACK is active (Tag 4 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER HEAD AC FEEDBACK",
+        "time": "2025-11-06 19:01:37",
+        "message": "LASER HEAD AC FEEDBACK is active (Tag 3 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CONTROLLER AC FEEDBACK",
+        "time": "2025-11-06 19:01:37",
+        "message": "CONTROLLER AC FEEDBACK is active (Tag 2 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "SURGE ARRESTER FEEDBACK",
+        "time": "2025-11-06 19:01:37",
+        "message": "SURGE ARRESTER FEEDBACK is active (Tag 1 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "Roll Change REV",
+        "time": "2025-11-06 18:54:46",
+        "message": "Roll Change REV is active (Tag 63 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "Roll Change FWD",
+        "time": "2025-11-06 18:54:46",
+        "message": "Roll Change FWD is active (Tag 62 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "ADVANCE PULSE",
+        "time": "2025-11-06 18:54:46",
+        "message": "ADVANCE PULSE is active (Tag 61 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "RIGHT POSITION NEED",
+        "time": "2025-11-06 18:54:46",
+        "message": "RIGHT POSITION NEED is active (Tag 60 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LEFT POSITION NEED",
+        "time": "2025-11-06 18:54:46",
+        "message": "LEFT POSITION NEED is active (Tag 59 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "Roll Change active",
+        "time": "2025-11-06 18:54:46",
+        "message": "Roll Change active is active (Tag 58 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CUTTER DN REED SW",
+        "time": "2025-11-06 18:54:46",
+        "message": "CUTTER DN REED SW is active (Tag 56 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CUTTER UP REED SW",
+        "time": "2025-11-06 18:54:46",
+        "message": "CUTTER UP REED SW is active (Tag 55 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "REED CENTER FB",
+        "time": "2025-11-06 18:54:46",
+        "message": "REED CENTER FB is active (Tag 54 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "REED LEFT FB",
+        "time": "2025-11-06 18:54:46",
+        "message": "REED LEFT FB is active (Tag 53 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "REED RIGHT FB",
+        "time": "2025-11-06 18:54:46",
+        "message": "REED RIGHT FB is active (Tag 52 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "DOOR LOCK 3",
+        "time": "2025-11-06 18:54:46",
+        "message": "DOOR LOCK 3 not engaged (Tag 51 <= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "DOOR LOCK 2",
+        "time": "2025-11-06 18:54:46",
+        "message": "DOOR LOCK 2 not engaged (Tag 50 <= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "DOOR LOCK 1",
+        "time": "2025-11-06 18:54:46",
+        "message": "DOOR LOCK 1 not engaged (Tag 49 <= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "FUME EXTRACTOR ERROR",
+        "time": "2025-11-06 18:54:46",
+        "message": "FUME EXTRACTOR ERROR is active (Tag 48 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "FUME EXTRACTOR READY System OK output N/O",
+        "time": "2025-11-06 18:54:46",
+        "message": "FUME EXTRACTOR READY System OK output N/O is active (Tag 47 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER MARKING COMPLETE",
+        "time": "2025-11-06 18:54:46",
+        "message": "LASER MARKING COMPLETE is active (Tag 46 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER MARKING",
+        "time": "2025-11-06 18:54:46",
+        "message": "LASER MARKING is active (Tag 45 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER TRIGGER READY",
+        "time": "2025-11-06 18:54:46",
+        "message": "LASER TRIGGER READY is active (Tag 44 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER CONTROLLER WARNING",
+        "time": "2025-11-06 18:54:46",
+        "message": "LASER CONTROLLER WARNING is active (Tag 43 >= 0.0)",
+        "status": "Active",
+        "severity": "Warning",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER CONTROLLER ERROR",
+        "time": "2025-11-06 18:54:46",
+        "message": "LASER CONTROLLER ERROR is active (Tag 42 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "COLOR SENSOR (LR-W500C)",
+        "time": "2025-11-06 18:54:46",
+        "message": "COLOR SENSOR (LR-W500C) is active (Tag 41 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CUTTER COVER SENSOR (E3Z-D87)",
+        "time": "2025-11-06 18:54:46",
+        "message": "CUTTER COVER SENSOR (E3Z-D87) is active (Tag 40 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    }
+]

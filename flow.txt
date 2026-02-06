@@ -1,0 +1,50 @@
+START
+  ↓
+[System Power-Up Sequence]
+  ↓
+[Equipment Power Control]
+  ↓
+[Emergency Power Controls]
+  ↓
+[Status Indication System]
+  ↓
+[Manual Controls]
+  ↓
+[AUTO LOGIC - Equipment Health Check]
+  ↓
+[Input Monitoring]
+  ↓
+[MES Data Loading]
+  ↓
+[Label Design Config Loading]
+  ↓
+[Group Processing Loop]
+  ↓
+┌─────────────────────────────────────────────────┐
+│ FOR EACH GROUP (up to 3 same-model VINs):       │
+│                                                 │
+│ ┌─────────────────────────────────────────────┐ │
+│ │ FOR EACH VIN IN GROUP:                      │ │
+│ │                                             │ │
+│ │ Step 1: Color Detection                     │ │
+│ │ Step 2: Camera Detection (presence)         │ │
+│ │ Step 3: Laser Ready/Error Check             │ │
+│ │ Step 4: Job Number Check                    │ │
+│ │ Step 5: Camera Program Change (present)     │ │
+│ │ Step 6: Camera Compare                      │ │
+│ │ Step 7: Camera TRG                          │ │
+│ │ Step 8: WX Sent                             │ │
+│ │ Step 9: WX Compare                          │ │
+│ │ Step 10: Laser Marking                      │ │
+│ │ Step 11: Camera Program Change (data)       │ │
+│ │ Step 12: Camera Trigger (data)              │ │
+│ │ Step 13: Camera Data Verification           │ │
+│ │ Step 14: Cutting Sequence (last VIN only)   │ │
+│ └─────────────────────────────────────────────┘ │
+└─────────────────────────────────────────────────┘
+  ↓
+[Interlock/Alarm Check]
+  ↓
+[NEXT GROUP]
+  ↓
+END

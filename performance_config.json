@@ -1,0 +1,31 @@
+{
+  "ui_updates": {
+    "modbus_status_interval": 10000,
+    "mes_status_interval": 5000,
+    "alarm_check_interval": 5000,
+    "banner_scroll_interval": 500,
+    "tag_monitor_interval": 5000,
+    "plant_status_interval": 10000,
+    "auto_status_interval": 2000
+  },
+  "threading": {
+    "max_concurrent_updates": 5,
+    "update_worker_sleep": 200,
+    "main_thread_sleep": 100
+  },
+  "caching": {
+    "tag_cache_interval": 200,
+    "max_log_entries": 500,
+    "database_connection_pool_size": 3
+  },
+  "memory_management": {
+    "enable_garbage_collection": true,
+    "gc_interval_seconds": 180,
+    "max_treeview_items": 500
+  },
+  "network": {
+    "modbus_timeout": 1.0,
+    "mes_timeout": 3.0,
+    "connection_retry_delay": 1.0
+  }
+}

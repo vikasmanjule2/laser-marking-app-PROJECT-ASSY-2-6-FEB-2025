@@ -1,0 +1,16 @@
+{
+    "admin": {
+        "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+        "role": "Administrator"
+    },
+    "eng1": {
+        "password": "9a3cf8523e14410a888aba07b589bf8284aa72c1b60cb7e56194b47539ce86de",
+        "role": "engineer",
+        "last_login": null
+    },
+    "op": {
+        "password": "037aeaeaf4bbf26ddabe7256a8294dc52da48d575a1247b5c2598c47de7aebab",
+        "role": "operator",
+        "last_login": null
+    }
+}

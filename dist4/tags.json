@@ -1,0 +1,1163 @@
+[
+    {
+        "address": "0",
+        "description": "SURGE ARRESTER FEEDBACK",
+        "type": "discrete_input",
+        "device": "SURGE ARRESTER",
+        "name": "001 Surge Arrester Feedback",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "1",
+        "description": "CONTROLLER AC FEEDBACK",
+        "type": "discrete_input",
+        "device": "MCB 7",
+        "name": "002 MCB7 Controller AC Feedback",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "2",
+        "description": "LASER HEAD AC FEEDBACK",
+        "type": "discrete_input",
+        "device": "MCB 8",
+        "name": "003 MCB8 Laser Head AC Feedback",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "3",
+        "description": "UPS POWER FEEDBACK",
+        "type": "discrete_input",
+        "device": "MCB 11",
+        "name": "004 MCB11 Ups Power Feedback",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "4",
+        "description": "LASER HEAD POWER FEEDBACK",
+        "type": "discrete_input",
+        "device": "MCB 12",
+        "name": "005 MCB12 Laser Head Power Feedback",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "5",
+        "description": "IPC 1 POWER",
+        "type": "discrete_input",
+        "device": "MCB 13",
+        "name": "006 MCB13 IPC 1 Power",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "6",
+        "description": "IPC 2 POWER",
+        "type": "discrete_input",
+        "device": "MCB 14",
+        "name": "007 MCB14 IPC 2 Power",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "7",
+        "description": "FUME EXTRACTOR POWER",
+        "type": "discrete_input",
+        "device": "MCB 15",
+        "name": "008 MCB15 Fume Extractor Power",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "8",
+        "description": "TO BIOLINK /SCANNER POWER",
+        "type": "discrete_input",
+        "device": "MCB 16",
+        "name": "009 MCB16 To Bio link/Scanner Power",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "9",
+        "description": "TO SERVO AMPLIFIER POWER",
+        "type": "discrete_input",
+        "device": "MCB 18",
+        "name": "010 MCB18 To Servo Amplifier Power",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "10",
+        "description": "TO MODULAR IO POWER 24VDC",
+        "type": "discrete_input",
+        "device": "MCB 20",
+        "name": "011 MCB20 To Modular IO Power 24VDC",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "11",
+        "description": "TO ETHERNET HUB 1 & 2 POWER 24VDC",
+        "type": "discrete_input",
+        "device": "MCB 21",
+        "name": "012 MCB21 To Ethernet Hub 1 & 2 Power 24VDC",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "12",
+        "description": "TO SMOKE DETECTOR POWER 24VDC",
+        "type": "discrete_input",
+        "device": "MCB 23",
+        "name": "013 MCB23 To Smoke Detector Power 24VDC",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "13",
+        "description": "TO SAFETY OUTPUT POWER 24VDC",
+        "type": "discrete_input",
+        "device": "MCB 23",
+        "name": "014 MCB23 To Safety Output Power 24VDC",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "14",
+        "description": "TO KEYENCE CAMERA POWER",
+        "type": "discrete_input",
+        "device": "MCB 24",
+        "name": "015 MCB24 To Keyence Camera Power",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "15",
+        "description": "PANEL E SHOP",
+        "type": "discrete_input",
+        "device": "PANEL E SHOP",
+        "name": "016 Panel E Shop",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "16",
+        "description": "MANUAL",
+        "type": "discrete_input",
+        "device": "SSW",
+        "name": "017 ssw Manual",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "17",
+        "description": "AUTO",
+        "type": "discrete_input",
+        "device": "SSW",
+        "name": "018 ssw Auto",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "18",
+        "description": "HOME POSITION",
+        "type": "discrete_input",
+        "device": "GREEN ILPB",
+        "name": "019 Green ILPB Home Position",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "19",
+        "description": "AUTO START",
+        "type": "discrete_input",
+        "device": "YELLOW ILPB",
+        "name": "020 Yellow ILPB AutoStart",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "20",
+        "description": "SERVO REV",
+        "type": "discrete_input",
+        "device": "SSPB",
+        "name": "021 SSPB Servo REV",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "21",
+        "description": "SERVO FWD",
+        "type": "discrete_input",
+        "device": "SSPB",
+        "name": "022 SSPB Servo FWD",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "22",
+        "description": "FAULT RESET",
+        "type": "discrete_input",
+        "device": "YELLOW PB",
+        "name": "023 Yellow PB Fault Reset",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "23",
+        "description": "LAMP TEST",
+        "type": "discrete_input",
+        "device": "YELLOW ILPB",
+        "name": "024 Yellow ILPB Lamp Test",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "24",
+        "description": "BUZZER RESET",
+        "type": "discrete_input",
+        "device": "YELLOW PB",
+        "name": "025 Yellow PB Buzzer Reset",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "25",
+        "description": "CUTTER CYL DN",
+        "type": "discrete_input",
+        "device": "SSPB",
+        "name": "026 SSPB Cutter Cyl DN",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "26",
+        "description": "CUTTER CYL UP",
+        "type": "discrete_input",
+        "device": "SSPB",
+        "name": "027 SSPB Cutter Cyl UP",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "27",
+        "description": "SPARE",
+        "type": "discrete_input",
+        "device": "SPARE",
+        "name": "028_spare",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "28",
+        "description": "MES HIGH",
+        "type": "discrete_input",
+        "device": "MES HIGH",
+        "name": "029 spare63",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "29",
+        "description": "SCANNER MODE",
+        "type": "discrete_input",
+        "device": "SCANNER MODE",
+        "name": "030 Scanner Mode",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "30",
+        "description": "Ready ON",
+        "type": "discrete_input",
+        "device": "Ready ON",
+        "name": "031 Ready ON",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "31",
+        "description": "CONTROL ON F/B",
+        "type": "discrete_input",
+        "device": "CONTROL ON F/B",
+        "name": "032 Control On F/B",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "32",
+        "description": "OPERATOR PANEL EMG STOP FEEDBACK",
+        "type": "discrete_input",
+        "device": "CR203",
+        "name": "033 CR203 Operator Panel Emg Stop Feedback",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "33",
+        "description": "SPARE",
+        "type": "discrete_input",
+        "device": "SPARE",
+        "name": "034 spare",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "34",
+        "description": "SMOKE DETECTOR ALARM",
+        "type": "discrete_input",
+        "device": "CR106",
+        "name": "035 CR106 Smoke Detector Alarm",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "35",
+        "description": "CAMERA ERROR",
+        "type": "discrete_input",
+        "device": "",
+        "name": "036 Camera Error",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "36",
+        "description": "CAMERA RUN",
+        "type": "discrete_input",
+        "device": "",
+        "name": "037 Camera Run",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "37",
+        "description": "TESA TAPE DETECTION SENSOR(LR-TB200C)",
+        "type": "discrete_input",
+        "device": "",
+        "name": "038 Tesa Tape Detection Sensor",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "38",
+        "description": "CUTTER COVER SENSOR (E3Z-D87)",
+        "type": "discrete_input",
+        "device": "",
+        "name": "039 Cutter Cover Sensor",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "39",
+        "description": "LABEL DETECTION COLLECTION TRAY SENSOR (E3FA-DP22)",
+        "type": "discrete_input",
+        "device": "",
+        "name": "040 Label Detection Collection Tray Sensor",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "40",
+        "description": "COLOR SENSOR (LR-W500C)",
+        "type": "discrete_input",
+        "device": "",
+        "name": "041 Color Sensor",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "41",
+        "description": "LASER CONTROLLER ERROR",
+        "type": "discrete_input",
+        "device": "",
+        "name": "042 Laser Controller Error",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "42",
+        "description": "LASER CONTROLLER WARNING",
+        "type": "discrete_input",
+        "device": "",
+        "name": "043 Laser Controller Warning",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "43",
+        "description": "LASER TRIGGER READY",
+        "type": "discrete_input",
+        "device": "",
+        "name": "044 Laser Trigger Ready",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "44",
+        "description": "LASER MARKING",
+        "type": "discrete_input",
+        "device": "",
+        "name": "045 Laser Marking",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "45",
+        "description": "LASER MARKING COMPLETE",
+        "type": "discrete_input",
+        "device": "",
+        "name": "046 Laser Marking Complete",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "46",
+        "description": "FUME EXTRACTOR READY System OK output N/O",
+        "type": "discrete_input",
+        "device": "D4NS-1AF",
+        "name": "047 Fume Extractor Ready",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "47",
+        "description": "FUME EXTRACTOR ERROR",
+        "type": "discrete_input",
+        "device": "",
+        "name": "048 Fume Extractor Error",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "48",
+        "description": "DOOR LOCK 1",
+        "type": "discrete_input",
+        "device": "D4NS-1AF",
+        "name": "049 D4NS-1AF Door Lock 1",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "49",
+        "description": "DOOR LOCK 2",
+        "type": "discrete_input",
+        "device": "D4NS-1AF",
+        "name": "050 D4NS-1AF Door Lock 2",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "50",
+        "description": "DOOR LOCK 3",
+        "type": "discrete_input",
+        "device": "D4NS-1AF",
+        "name": "051 D4NS-1AF Door Lock 3",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "51",
+        "description": "REED RIGHT FB",
+        "type": "discrete_input",
+        "device": "REED RIGHT FB",
+        "name": "052 REED RIGHT FB",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "52",
+        "description": "REED LEFT FB",
+        "type": "discrete_input",
+        "device": "REED LEFT FB",
+        "name": "053 REED LEFT FB",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "53",
+        "description": "REED CENTER FB",
+        "type": "discrete_input",
+        "device": "REED CENTER FB",
+        "name": "054 REED CENTER FB",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "54",
+        "description": "CUTTER DN REED SW",
+        "type": "discrete_input",
+        "device": "REED SW",
+        "name": "055 CUTTER DN REED SW",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "55",
+        "description": "CUTTER UP REED SW",
+        "type": "discrete_input",
+        "device": "REED SW",
+        "name": "056 CUTTER UP REED SW",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "56",
+        "description": "AIR PRESSURE FAULT",
+        "type": "discrete_input",
+        "device": "AIR PRESSURE FAULT",
+        "name": "057 Air Pressure Fault",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "57",
+        "description": "Roll Change active",
+        "type": "discrete_input",
+        "device": "Roll Change SSW",
+        "name": "058 Roll Change Active SSW",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "58",
+        "description": "LEFT POSITION NEED",
+        "type": "discrete_input",
+        "device": "LEFT POSITION NEED",
+        "name": "059 LEFT POSITION NEED",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "59",
+        "description": "RIGHT POSITION NEED",
+        "type": "discrete_input",
+        "device": "RIGHT POSITION NEED",
+        "name": "060 RIGHT POSITION NEED",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "60",
+        "description": "airblowe_input",
+        "type": "discrete_input",
+        "device": "Air Blower Input",
+        "name": "061 Air Blower Input",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "61",
+        "description": "Roll Change REV",
+        "type": "discrete_input",
+        "device": "Roll Change REV PB",
+        "name": "062 Roll Change REV",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "62",
+        "description": "Roll Change FWD",
+        "type": "discrete_input",
+        "device": "Roll Change FWD PB",
+        "name": "063 Roll Change FWD",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "63",
+        "description": "SPARE",
+        "type": "discrete_input",
+        "device": "SPARE",
+        "name": "064 spare",
+        "bit": "",
+        "direction": "input"
+    },
+    {
+        "address": "64",
+        "description": "CONTROL POWER ON",
+        "type": "coil",
+        "device": "LAMP",
+        "name": "065 Lamp Control Power On",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "65",
+        "description": "HOME POSITION OUT",
+        "type": "coil",
+        "device": "ILPB",
+        "name": "066 ILPB Home Position OUT",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "66",
+        "description": "AUTO START LMP",
+        "type": "coil",
+        "device": "ILPB",
+        "name": "067 ILPB Auto Start",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "67",
+        "description": "SERVO FWD",
+        "type": "coil",
+        "device": "LAMP",
+        "name": "068 Lamp Servo Fwd",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "68",
+        "description": "SERVO REV",
+        "type": "coil",
+        "device": "LAMP",
+        "name": "069 Lamp Servo Rev",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "69",
+        "description": "LAMP TEST OUT",
+        "type": "coil",
+        "device": "ILPB",
+        "name": "070 ILPB Lamp Test",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "70",
+        "description": "HOME POSITION PB LAMP",
+        "type": "coil",
+        "device": "ILPB",
+        "name": "071 HOME POSITION PB LAMP",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "71",
+        "description": "PRINTING OK",
+        "type": "coil",
+        "device": "LAMP",
+        "name": "072 Lamp Printing Ok",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "72",
+        "description": "OCR SCAN OK",
+        "type": "coil",
+        "device": "LAMP",
+        "name": "073 Lamp OCR Scan Ok",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "73",
+        "description": "ID LABEL AT PICK AREA",
+        "type": "coil",
+        "device": "LAMP",
+        "name": "074 Lamp Id Label At Pick Area",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "74",
+        "description": "HOME POSITION NOT OK",
+        "type": "coil",
+        "device": "LAMP",
+        "name": "075 Lamp Home Position Not Ok",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "75",
+        "description": "PRINTING NOT OK",
+        "type": "coil",
+        "device": "LAMP",
+        "name": "076 Lamp Printing Not Ok",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "76",
+        "description": "OCR SCAN NOT OK",
+        "type": "coil",
+        "device": "LAMP",
+        "name": "077 Lamp OCR Scan Not Ok",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "77",
+        "description": "BE EMERGENCY STOP",
+        "type": "coil",
+        "device": "LAMP",
+        "name": "078 Lamp Be Emergency Stop",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "78",
+        "description": "PANEL EMERGENCY STOP",
+        "type": "coil",
+        "device": "LAMP",
+        "name": "079 Lamp Panel Emergency Stop",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "79",
+        "description": "SPARE",
+        "type": "coil",
+        "device": "SPARE",
+        "name": "080 spareOutput",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "80",
+        "description": "CONTROLLER AC MS01",
+        "type": "coil",
+        "device": "CONTROLLER AC MS01",
+        "name": "081 Controller AC MS01",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "81",
+        "description": "LASER HEAD AC MS02",
+        "type": "coil",
+        "device": "LASER HEAD AC MS02",
+        "name": "082 Laser Head AC MS02",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "82",
+        "description": "FUME EXTRACTOR MS03",
+        "type": "coil",
+        "device": "FUME EXTRACTOR MS03",
+        "name": "083 Fume Extractor MS03",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "83",
+        "description": "SERVO ON MS04",
+        "type": "coil",
+        "device": "SERVO ON MS04",
+        "name": "084 Servo On MS04",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "84",
+        "description": "FUME EXTRACTOR START",
+        "type": "coil",
+        "device": "FUME EXTRACTOR START",
+        "name": "085 Fume Extractor Start",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "85",
+        "description": "MAINTANCE LIGHT",
+        "type": "coil",
+        "device": "MAINTANCE LIGHT",
+        "name": "086 Maintance Light",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "86",
+        "description": "CUTTER FWD OUT",
+        "type": "coil",
+        "device": "CUTTER FWD",
+        "name": "087 CUTTER FWD",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "87",
+        "description": "CUTTER REV OUT",
+        "type": "coil",
+        "device": "CUTTER REV",
+        "name": "088 CUTTER REV",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "88",
+        "description": "LASER TRIGGER",
+        "type": "coil",
+        "device": "LASER TRIGGER",
+        "name": "089 Laser Trigger",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "89",
+        "description": "LASER ERROR RESET",
+        "type": "coil",
+        "device": "LASER ERROR RESET",
+        "name": "090 Laser Error Reset",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "90",
+        "description": "CONTROLLER SHUTTER",
+        "type": "coil",
+        "device": "CONTROLLER SHUTTER",
+        "name": "091 Controller Shutter",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "91",
+        "description": "AIR BLOWER",
+        "type": "coil",
+        "device": "AIR BLOWER",
+        "name": "092 AIR BLOWER",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "92",
+        "description": "CAMERA ERROR RESET",
+        "type": "coil",
+        "device": "CAMERA ERROR RESET",
+        "name": "093 Camera Error Reset",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "93",
+        "description": "TOWER LAMP 1 RED",
+        "type": "coil",
+        "device": "CRY00097",
+        "name": "094 CRY00097 Tower Lamp 1 Red",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "94",
+        "description": "TOWER LAMP 1 AMBER",
+        "type": "coil",
+        "device": "CRY00098",
+        "name": "095 CRY00098 Tower Lamp 1 Amber",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "95",
+        "description": "TOWER LAMP 1 GREEN",
+        "type": "coil",
+        "device": "CRY00099",
+        "name": "096 CRY00099 Tower Lamp 1 Green",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "96",
+        "description": "TOWER LAMP 1 BLUE",
+        "type": "coil",
+        "device": "CRY00100",
+        "name": "097 CRY00100 Tower Lamp 1 Blue",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "97",
+        "description": "TOWER LAMP 1 WHITE",
+        "type": "coil",
+        "device": "CRY00101",
+        "name": "098 CRY00101 Tower Lamp 1 White",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "98",
+        "description": "TOWER LAMP 2 RED",
+        "type": "coil",
+        "device": "CRY00102",
+        "name": "099 CRY00102 Tower Lamp 2 Red",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "99",
+        "description": "TOWER LAMP 2 AMBER",
+        "type": "coil",
+        "device": "CRY00103",
+        "name": "100 CRY00103 Tower Lamp 2 Amber",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "100",
+        "description": "TOWER LAMP 2 GREEN",
+        "type": "coil",
+        "device": "CRY00104",
+        "name": "101 CRY00104 Tower Lamp 2 Green",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "101",
+        "description": "TOWER LAMP 2 BLUE",
+        "type": "coil",
+        "device": "CRY00105",
+        "name": "102 CRY00105 Tower Lamp 2 Blue",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "102",
+        "description": "TOWER LAMP 2 WHITE",
+        "type": "coil",
+        "device": "CRY00106",
+        "name": "103 CRY00106 Tower Lamp 2 White",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "103",
+        "description": "BIN1 SELECT",
+        "type": "coil",
+        "device": "BIN CYLINDER FWD",
+        "name": "104 BIN Cylinder FWD",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "104",
+        "description": "BIN2 SELECT",
+        "type": "coil",
+        "device": "BIN CYLINDER REV",
+        "name": "105 BIN Cylinder REV",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "105",
+        "description": "SERVO BREAK",
+        "type": "coil",
+        "device": "SERVO BREAK",
+        "name": "106 SERVO BREAK",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "106",
+        "description": "TOWER LAMP 1 BUZZER",
+        "type": "coil",
+        "device": "TOWER LAMP 1 BUZZER",
+        "name": "107 TOWER LAMP 1 BUZZER",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "107",
+        "description": "TOWER LAMP 2 BUZZER",
+        "type": "coil",
+        "device": "TOWER LAMP 2 BUZZER",
+        "name": "108 TOWER LAMP 2 BUZZER",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "108",
+        "description": "INFO ALARM TO ANDON",
+        "type": "coil",
+        "device": "INFO ALARM TO ANDON",
+        "name": "109 INFO ALARM TO ANDON",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "109",
+        "description": "STOPPAGE ALARM TO ANDON",
+        "type": "coil",
+        "device": "STOPPAGE ALARM TO ANDON",
+        "name": "110 STOPPAGE ALARM TO ANDON",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "110",
+        "description": "SPARE",
+        "type": "coil",
+        "device": "SPARE",
+        "name": "111 spareOutput",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "111",
+        "description": "SPARE",
+        "type": "coil",
+        "device": "SPARE",
+        "name": "112 spareOutput",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "112",
+        "description": "SPARE",
+        "type": "coil",
+        "device": "SPARE",
+        "name": "113 spareOutput",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "113",
+        "description": "SPARE",
+        "type": "coil",
+        "device": "SPARE",
+        "name": "114 spareOutput",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "114",
+        "description": "SPARE",
+        "type": "coil",
+        "device": "SPARE",
+        "name": "115 spareOutput",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "115",
+        "description": "SPARE",
+        "type": "coil",
+        "device": "SPARE",
+        "name": "116 spareOutput",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "116",
+        "description": "SPARE",
+        "type": "coil",
+        "device": "SPARE",
+        "name": "117 spareOutput",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "117",
+        "description": "SPARE",
+        "type": "coil",
+        "device": "SPARE",
+        "name": "118 spareOutput",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "118",
+        "description": "SPARE",
+        "type": "coil",
+        "device": "SPARE",
+        "name": "119 spareOutput",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "119",
+        "description": "SPARE",
+        "type": "coil",
+        "device": "SPARE",
+        "name": "120 spareOutput",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "120",
+        "description": "SPARE",
+        "type": "coil",
+        "device": "SPARE",
+        "name": "121 spareOutput",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "121",
+        "description": "SPARE",
+        "type": "coil",
+        "device": "SPARE",
+        "name": "122 spareOutput",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "122",
+        "description": "SPARE",
+        "type": "coil",
+        "device": "SPARE",
+        "name": "123 spareOutput",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "123",
+        "description": "SPARE",
+        "type": "coil",
+        "device": "SPARE",
+        "name": "124 spareOutput",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "124",
+        "description": "SPARE",
+        "type": "coil",
+        "device": "SPARE",
+        "name": "125 spareOutput",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "125",
+        "description": "SPARE",
+        "type": "coil",
+        "device": "SPARE",
+        "name": "126 spareOutput",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "126",
+        "description": "SPARE",
+        "type": "coil",
+        "device": "SPARE",
+        "name": "127 spareOutput",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "127",
+        "description": "SPARE",
+        "type": "coil",
+        "device": "SPARE",
+        "name": "128 spareOutput",
+        "bit": "",
+        "direction": "output"
+    },
+    {
+        "address": "0",
+        "description": "LVDT Sensor Value",
+        "type": "holding_register",
+        "device": "LVDT",
+        "name": "lvdtSensor",
+        "bit": "",
+        "direction": "input"
+    }
+]

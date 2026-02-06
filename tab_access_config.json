@@ -1,0 +1,21 @@
+{
+  "Plant Layout": true,
+  "Tag Management": false,
+  "Tag Monitor": false,
+  "IO Status": true,
+  "Alarms": true,
+  "Auto Mode + Monitor": false,
+  "Servo Control": false,
+  "Label Settings": true,
+  "MES Data Monitor": true,
+  "MES Data Viewer": true,
+  "Event Log": false,
+  "Log": false,
+  "Performance": false,
+  "Diagnostic": false,
+  "MES Marking": true,
+  "Toggle Coils": false,
+  "Lamps": true,
+  "LVDT Settings": true,
+  "Checkbox Config": true
+}

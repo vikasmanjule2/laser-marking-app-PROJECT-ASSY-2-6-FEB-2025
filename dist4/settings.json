@@ -1,0 +1,68 @@
+{
+  "laser": {
+    "type": "TCP",
+    "ip": "192.168.0.20",
+    "port": "50002",
+    "usb_port": "",
+    "interface": ""
+  },
+  "camera": {
+    "type": "TCP",
+    "ip": "192.168.0.11",
+    "port": "8500",
+    "usb_port": "",
+    "interface": ""
+  },
+  "io": {
+    "type": "TCP",
+    "ip": "192.168.0.13",
+    "port": "502",
+    "usb_port": "",
+    "interface": ""
+  },
+  "servo": {
+    "type": "TCP",
+    "ip": "",
+    "port": "",
+    "usb_port": "",
+    "interface": "eth0"
+  },
+  "finger": {
+    "type": "TCP",
+    "ip": "",
+    "port": "",
+    "usb_port": "COM3",
+    "interface": ""
+  },
+  "database": {
+    "server": "localhost",
+    "name": "MESDB3",
+    "username": "sa",
+    "password": "sql_1234"
+  },
+  "savior_database": {
+    "server": "DESKTOP-3KFHUO7",
+    "name": "SAVIOR",
+    "username": "sa",
+    "password": "sql_1234"
+  },
+  "modbus": {
+    "implementation": "python",
+    "service_host": "127.0.0.1",
+    "service_port": 15020,
+    "poll_interval": 0.5
+  },
+  "analog_io": {
+    "ip": "192.168.0.14",
+    "port": 502,
+    "poll_interval": 0.5,
+    "implementation": "python",
+    "device": ""
+  },
+  "mes": {
+    "ip": "10.54.16.136",
+    "port": 8217,
+    "device_id": "DOAP342",
+    "auto_start": false
+  }
+}

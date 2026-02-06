@@ -1,0 +1,50 @@
+[
+    {
+        "name": "LASER TRIGGER READY",
+        "time": "2025-11-08 12:54:58",
+        "message": "LASER TRIGGER READY is active (Tag 44 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER CONTROLLER WARNING",
+        "time": "2025-11-08 12:54:58",
+        "message": "LASER CONTROLLER WARNING is active (Tag 43 >= 0.0)",
+        "status": "Active",
+        "severity": "Warning",
+        "cleared_time": ""
+    },
+    {
+        "name": "LASER CONTROLLER ERROR",
+        "time": "2025-11-08 12:54:58",
+        "message": "LASER CONTROLLER ERROR is active (Tag 42 >= 0.0)",
+        "status": "Active",
+        "severity": "Critical",
+        "cleared_time": ""
+    },
+    {
+        "name": "COLOR SENSOR (LR-W500C)",
+        "time": "2025-11-08 12:54:58",
+        "message": "COLOR SENSOR (LR-W500C) is active (Tag 41 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "CUTTER COVER SENSOR (E3Z-D87)",
+        "time": "2025-11-08 12:54:58",
+        "message": "CUTTER COVER SENSOR (E3Z-D87) is active (Tag 40 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    },
+    {
+        "name": "LABEL DETECTION COLLECTION TRAY SENSOR (E3FA-DP22)",
+        "time": "2025-11-08 12:54:58",
+        "message": "LABEL DETECTION COLLECTION TRAY SENSOR (E3FA-DP22) is active (Tag 39 >= 0.0)",
+        "status": "Active",
+        "severity": "Info",
+        "cleared_time": ""
+    }
+]
